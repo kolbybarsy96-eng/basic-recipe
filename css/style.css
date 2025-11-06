@@ -1,0 +1,38 @@
+body {
+    background-color: whitesmoke;
+    color: black   ;    
+}
+p {
+}
+div {
+    color: brown;
+    text-align: center;
+    color:rgb(38, 37, 128);
+   
+}
+
+span {
+   background-color: beige ;
+   color: blueviolet;
+}
+ h1 {
+    font-size: x-large;
+    text-align: center;
+ }
+ h2 {
+    font-size: larger;
+    text-align: center;
+ }
+ h3 {
+    font-size: large;
+    text-align: center;
+ }
+ h4{
+    font-size: medium;
+    text-align: center;
+ }
+ .fit-picture {
+   width: 400px;
+   height: auto;
+   ;
+ }
